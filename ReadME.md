@@ -9,6 +9,10 @@ I'm Thapendra Donepudi (he/him), a B.Tech student in Artificial Intelligence at 
 
 ## 🧰 Skills & Tools
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,c,react,nodejs,nextjs,flask,tensorflow,opencv,mongodb,git,github,html,css&amp;perline=7" alt="Python, JavaScript, C, React, Node.js, Next.js, Flask, TensorFlow, OpenCV, MongoDB, Git, GitHub, HTML and CSS icons" />
+</p>
+
 | Area | Stack |
 |:--|:--|
 | ![Languages](https://img.shields.io/badge/Languages-2563EB?style=flat-square) | Python · JavaScript · C · SQL |
@@ -36,3 +40,5 @@ I'm Thapendra Donepudi (he/him), a B.Tech student in Artificial Intelligence at 
 ---
 
 ✨ *“Always eager to learn, experiment, and innovate.”*  
+
+![Gradient wave footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:8b5cf6&height=100&section=footer)
